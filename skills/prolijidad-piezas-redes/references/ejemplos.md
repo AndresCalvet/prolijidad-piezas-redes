@@ -6,7 +6,7 @@ Las barras indican saltos de línea. La elección final depende de la fuente, la
 
 | Problema | Corrección propuesta |
 | --- | --- |
-| Una casa pensada para / vos | Una casa / pensada para vos |
+| Tu casa lista para el / verano | Tu casa lista / para el verano |
 | Consultá con nuestro equipo de / especialistas | Consultá con nuestro / equipo de especialistas |
 | Obras que cumplen con / los plazos | Obras que cumplen / con los plazos |
 | Ahorrá hasta un 25 / % en el servicio | Ahorrá hasta un 25 % / en el servicio |

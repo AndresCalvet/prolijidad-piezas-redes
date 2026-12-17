@@ -27,9 +27,9 @@ def guides(width, height, preset):
         crop_h = min(height, round(width * 4/3))
         x, y = (width-crop_w)//2, (height-crop_h)//2
         result["simulacion_recorte_central_3_4"] = [x, y, x+crop_w, y+crop_h]
-    if preset == "vertical-ad":
+    if preset in ("vertical", "vertical-ad"):
         x = round(width * .06)
-        result["zona_segura_ads_orientativa"] = [
+        result["zona_segura_orientativa"] = [
             x, round(height * .14), width-x, height-round(height * .35)
         ]
     return result

@@ -8,11 +8,23 @@ license: MIT
 
 El objetivo es entregar piezas cuya información se lea con facilidad en el contexto en que se publicará. Aplicar esta guía durante el diseño y en la revisión final de las exportaciones. Funciona con cualquier dirección visual, nicho, marca o herramienta.
 
+## Reglas obligatorias
+
+Se cumplen siempre, salvo que la marca o el usuario indiquen otra cosa. El resto de la guía es orientativo.
+
+1. **Sin palabras solas:** la última línea de un título tiene dos palabras o más. Excepción: un titular de una única palabra o una línea breve compuesta así a propósito.
+2. **Sin palabras colgadas:** ninguna línea no final termina en una palabra que depende de la siguiente (lista en la sección 3).
+3. **Mínimo de 24 px** para cualquier texto que haya que leer, en un lienzo de 1080 px de ancho.
+4. **Un solo margen izquierdo** en composiciones alineadas a la izquierda: logo, título, módulos y pie arrancan en la misma línea vertical. En composiciones centradas, un solo eje.
+5. **Posiciones fijas en carruseles:** logo, título y pie no cambian de lugar entre placas equivalentes.
+
+Si una excepción es deliberada, informarla al entregar.
+
 ## 1. Orden de trabajo
 
 1. Identificar la plataforma, el formato, el objetivo, el mensaje esencial y el público. Usar el manual de marca, los diseños aprobados y las instrucciones del usuario cuando existan. Si falta un dato, avanzar con una hipótesis razonable y dejarla explícita cuando afecte el resultado.
 2. Separar el titular, la información secundaria y la acción. Conservar los datos confirmados y la intención de la pieza. Si hay un texto aprobado o se pidió que no cambie, corregir su presentación sin modificar el significado ni las palabras.
-3. Definir cortes de línea intencionales, tamaños y una grilla de alineación. Diseñar una variante representativa antes de extender una serie cuando sea útil.
+3. Antes de diseñar, escribir cada título con los cortes marcados con «/» y verificar las reglas de la sección 3. Definir luego tamaños y una grilla de alineación. Diseñar una variante representativa antes de extender una serie cuando sea útil.
 4. Comprobar el resultado exportado, preferiblemente al tamaño real de la pieza y a una anchura de visualización móvil de 360–390 px. En un carrusel, revisar todas las placas y la secuencia completa.
 5. Corregir los problemas observados en las piezas que se está autorizado a editar. Si se pidió una auditoría, informar por placa y elemento qué cambiar y cómo. Si una comprobación no es posible, indicarlo sin asumir que pasó.
 
@@ -27,6 +39,7 @@ Consultar [formatos-y-fuentes.md](references/formatos-y-fuentes.md) para medidas
 - Para series, fijar la posición de elementos recurrentes y prever títulos de distintas longitudes. Reservar una zona de título o establecer variantes justificadas para mantener el ritmo, sin dejar huecos incómodos.
 - Considerar tanto la visualización en el feed como en la miniatura del perfil. Verificar el recorte real o simularlo con las proporciones pertinentes, en vez de asumir una vista universal.
 - Fondos, fotografías y elementos decorativos pueden llegar al borde si la pieza lo permite. Los elementos imprescindibles necesitan un margen suficiente.
+- En historias y Reels, también orgánicos, dejar como punto de partida 270 px libres arriba, 672 px abajo y 65 px a cada lado sobre 1080 × 1920. En esas franjas puede haber fondo, no texto ni logo.
 - En una portada de video, evaluar la visualización como portada y dentro del reproductor. La zona segura de un anuncio no sustituye la comprobación de la vista orgánica, ni de otros placements.
 
 ## 3. Cortes de línea
@@ -35,8 +48,8 @@ En una pieza de formato fijo, elegir manualmente los saltos del titular y compro
 
 ### Criterios prioritarios
 
-- Evitar una última línea de una sola palabra cuando sea consecuencia accidental de la caja o de la composición. Un titular intencionalmente compuesto por una única palabra o una línea breve con valor editorial puede ser correcto.
-- Evitar terminar una línea no final en palabras que dependen de las siguientes: a, al, con, de, del, el, en, es, la, las, lo, los, no, o, para, por, que, se, sin, su, tu, un, una, y. Adaptar al idioma y a la construcción sintáctica.
+- **[OBLIGATORIA]** Evitar una última línea de una sola palabra cuando sea consecuencia accidental de la caja o de la composición. Un titular intencionalmente compuesto por una única palabra o una línea breve con valor editorial puede ser correcto.
+- **[OBLIGATORIA]** No terminar una línea no final en palabras que dependen de las siguientes: a, al, con, de, del, el, en, es, la, las, lo, los, no, o, para, por, que, se, sin, su, tu, un, una, y. Adaptar al idioma y a la construcción sintáctica.
 - Respetar las unidades de sentido. Mantener unidos, cuando sea viable, número y unidad, cifra con su signo, nombres propios, marcas, abreviaturas y fechas.
 - Evitar partir palabras con guiones en titulares y textos cortos. Usar espacio no separable solo donde convenga conservar una unidad.
 - Evaluar la longitud por el ancho visual de cada línea, no por el número de caracteres. Como punto de partida, la línea más corta puede ocupar aproximadamente el 60 % de la más larga, con excepciones cuando la lectura o la composición lo justifiquen.
@@ -51,7 +64,7 @@ Prioridad: sentido y corrección lingüística, legibilidad, evitar palabras sol
 
 Para corregir: probar otro corte, ajustar la caja de texto, revisar el espaciado y, si es necesario, cambiar el cuerpo dentro de un rango coherente con toda la serie. Si el contenido no entra con buena legibilidad, redistribuirlo, dividirlo en placas o proponer una síntesis respetando el alcance del encargo. Evitar deformar la fuente o comprimir artificialmente el interletrado.
 
-En Canva o Figma, verificar cómo afectan Enter, Shift+Enter y el ajuste automático de la caja a los saltos. En HTML/CSS, usar saltos intencionales y espacios no separables con criterio, comprobar desbordamientos y usar balanceo automático cuando ayude. Revisar el resultado aun cuando el editor aplique ajustes automáticamente.
+En Canva, cortar con Enter dentro de la misma caja y revisar que no agregue espacio de párrafo. En Figma e Illustrator, usar Shift + Enter. En los tres, comprobar que el ajuste automático de la caja no sume otros saltos. En HTML/CSS, usar saltos intencionales y espacios no separables con criterio, comprobar desbordamientos y usar balanceo automático cuando ayude. Revisar el resultado aun cuando el editor aplique ajustes automáticamente.
 
 ## 4. Tipografía y ortografía
 
@@ -65,7 +78,7 @@ Rangos de partida para un lienzo de 1080 px de ancho. Adaptarlos al formato, a l
 | Cuerpo | 36–44 px | 1,25–1,45 |
 | Etiqueta o pie | 30–36 px | 1,15–1,3 |
 
-- Priorizar un tamaño de lectura cómodo en el móvil. En una imagen de 1080 px mostrada a 390 px, un texto de 24 px equivale aproximadamente a 8,7 px de altura nominal escalada. Reservar el texto diminuto para elementos accesorios que no sean necesarios para entender la pieza; si es información esencial, aumentar su tamaño o simplificar la composición.
+- **[OBLIGATORIA]** Ningún texto que haya que leer mide menos de 24 px. Es un piso, no un objetivo: priorizar un tamaño de lectura cómodo en el móvil. En una imagen de 1080 px mostrada a 390 px, un texto de 24 px equivale aproximadamente a 8,7 px de altura nominal escalada. Si la información es esencial, usar los rangos de la tabla o simplificar la composición.
 - Mantener una jerarquía visible. Usar una o dos familias por defecto, salvo que el sistema de marca indique otra cosa. No forzar un número de estilos o una proporción de tamaños que contradiga el diseño.
 - Preferir la alineación a la izquierda para bloques de lectura; centrar cuando la composición y la longitud lo permitan. Evitar el texto justificado con espacios irregulares.
 - Revisar signos, tildes, mayúsculas, espacios, números, unidades, nombres propios, datos de contacto y comillas. Respetar el idioma y la variante lingüística del proyecto.
